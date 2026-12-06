@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>मम्मी के लिए एक छोटी-सी चिट्ठी ♥</title>
+  <meta name="description" content="प्यार से बनाया गया एक छोटा-सा कोना।" />
+  <meta name="theme-color" content="#C9DDEF" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 27s-10-6.2-10-13a5.5 5.5 0 0 1 10-3.2A5.5 5.5 0 0 1 26 14c0 6.8-10 13-10 13z' fill='%23C8453B'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/tiro-devanagari-hindi-normal-400-devanagari.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/kalam-normal-400-devanagari.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/fonts-hi.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-sealed">
+
+  <!-- Shared SVG defs: paper edges + the bluebird, reused everywhere -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="deckle" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="7" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="inkwobble">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" />
+      </filter>
+
+      <symbol id="bird" viewBox="0 0 132 108">
+        <g fill="none" stroke="#2C3A57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#inkwobble)">
+          <path d="M66 88 L63 101 M60 101 L68 101 M79 87 L80 101 M76 101 L84 101" stroke-width="2" />
+          <path class="bird-body" fill="#C9DDEF" d="M108 30 C104 18 86 16 78 26 C72 33 70 41 63 46 C53 52 43 53 33 57 L7 49 L15 63 L5 73 L35 71 C43 83 57 90 74 88 C95 86 109 71 110 51 C110 43 110 38 108 30 Z" />
+          <path class="bird-wing" fill="#A9C6E2" d="M48 60 C58 50 79 51 88 63 C82 74 64 79 51 72 C55 68 53 63 48 60 Z" />
+          <path d="M60 64 C66 62 73 63 78 67 M57 69 C63 68 69 69 73 72" stroke-width="1.6" />
+          <path d="M77 85 C93 81 104 70 107 55" stroke-width="1.5" stroke-dasharray="1 5" />
+          <path fill="#F2D98C" d="M108 33 L123 39 L108 44 Z" />
+          <circle cx="97" cy="33" r="2.6" fill="#2C3A57" stroke="none" />
+          <circle cx="97.9" cy="32.1" r="0.8" fill="#fff" stroke="none" />
+          <ellipse cx="96" cy="44" rx="4.5" ry="2.6" fill="#E8A79C" stroke="none" opacity=".55" />
+        </g>
+      </symbol>
+
+      <symbol id="sprig" viewBox="0 0 120 150">
+        <g fill="none" stroke="#2C3A57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#inkwobble)">
+          <path d="M60 145 C58 110 62 80 60 40" />
+          <path d="M60 110 C46 104 38 92 36 80 C48 84 58 94 60 110 Z" fill="#C9DDEF" />
+          <path d="M61 88 C74 82 82 70 84 58 C72 62 62 72 61 88 Z" fill="#C9DDEF" />
+          <path d="M60 126 C72 122 80 114 82 104 C70 106 62 114 60 126 Z" fill="#A9C6E2" />
+          <g transform="translate(60 34)">
+            <path fill="#F8F2E4" d="M0 -16 C7 -16 9 -8 0 0 C-9 -8 -7 -16 0 -16 Z M0 -16 C7 -16 9 -8 0 0 Z" />
+            <path fill="#F8F2E4" d="M0 0 C8 -9 17 -6 15 2 C13 8 5 8 0 0 Z" />
+            <path fill="#F8F2E4" d="M0 0 C-8 -9 -17 -6 -15 2 C-13 8 -5 8 0 0 Z" />
+            <path fill="#F8F2E4" d="M0 0 C6 6 9 15 2 17 C-4 18 -5 9 0 0 Z" />
+            <path fill="#F8F2E4" d="M0 0 C-6 6 -12 13 -6 16 C-1 18 1 9 0 0 Z" />
+            <circle r="3.6" fill="#F2D98C" />
+          </g>
+        </g>
+      </symbol>
+
+      <!-- Mehendi corner: paisley (keri), dotted arcs and a little vine -->
+      <symbol id="mehendi" viewBox="0 0 150 150">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M150 20 A20 20 0 0 1 130 0" />
+          <path d="M150 34 A34 34 0 0 1 116 0" />
+          <path d="M150 50 A50 50 0 0 1 100 0" stroke-width="3.4" stroke-dasharray="0 8" />
+          <path d="M150 62 C142 60 140 54 144 50 M138 62 C134 56 128 56 126 50 M122 58 C122 52 116 46 110 46 M108 40 C104 36 100 34 96 34 M94 26 C90 26 86 22 88 16 M88 12 C82 12 80 8 82 2" />
+          <g transform="translate(78 80) rotate(-42)">
+            <path d="M0 34 C-22 30 -26 2 -10 -14 C2 -26 24 -22 26 -4 C28 12 12 18 4 10 C-2 4 4 -4 10 -2" />
+            <path d="M-3 25 C-15 21 -17 5 -8 -5 C0 -13 13 -11 16 -2" stroke-dasharray="1 4.5" stroke-width="2.2" />
+            <circle cx="10" cy="4" r="2" fill="currentColor" stroke="none" />
+            <path d="M0 34 C4 40 2 46 -4 48" />
+          </g>
+          <g transform="translate(40 24)">
+            <circle r="2.6" fill="currentColor" stroke="none" />
+            <path d="M0 -4 C4 -11 -4 -11 0 -4 Z M4 0 C11 4 11 -4 4 0 Z M0 4 C-4 11 4 11 0 4 Z M-4 0 C-11 -4 -11 4 -4 0 Z" />
+          </g>
+          <path d="M100 2 C84 8 64 12 48 22 M150 62 C140 80 138 104 132 120" />
+          <g fill="currentColor" stroke="none"><circle cx="132" cy="126" r="2.2" /><circle cx="56" cy="40" r="1.8" /><circle cx="64" cy="48" r="1.4" /><circle cx="118" cy="104" r="1.8" /></g>
+        </g>
+      </symbol>
+
+      <!-- Rangoli: eight petals, a red centre and a ring of kolam dots -->
+      <symbol id="rangoli" viewBox="-50 -50 100 100">
+        <g stroke="#2C3A57" stroke-width="1.5" stroke-linejoin="round">
+          <g id="rg-petal-a"><path d="M0 -9 C8 -19 7 -32 0 -40 C-7 -32 -8 -19 0 -9 Z" fill="#EFA93A" /></g>
+          <use href="#rg-petal-a" transform="rotate(90)" /><use href="#rg-petal-a" transform="rotate(180)" /><use href="#rg-petal-a" transform="rotate(270)" />
+          <g transform="rotate(45)"><path id="rg-petal-b" d="M0 -9 C6 -16 6 -26 0 -32 C-6 -26 -6 -16 0 -9 Z" fill="#A9C6E2" /></g>
+          <use href="#rg-petal-b" transform="rotate(135)" /><use href="#rg-petal-b" transform="rotate(225)" /><use href="#rg-petal-b" transform="rotate(315)" />
+          <circle r="9" fill="#C8453B" /><circle r="4" fill="#F2D98C" />
+        </g>
+        <g fill="#2C3A57">
+          <circle cx="0" cy="-46" r="1.9" /><circle cx="17.6" cy="-42.5" r="1.9" /><circle cx="32.5" cy="-32.5" r="1.9" /><circle cx="42.5" cy="-17.6" r="1.9" />
+          <circle cx="46" cy="0" r="1.9" /><circle cx="42.5" cy="17.6" r="1.9" /><circle cx="32.5" cy="32.5" r="1.9" /><circle cx="17.6" cy="42.5" r="1.9" />
+          <circle cx="0" cy="46" r="1.9" /><circle cx="-17.6" cy="42.5" r="1.9" /><circle cx="-32.5" cy="32.5" r="1.9" /><circle cx="-42.5" cy="17.6" r="1.9" />
+          <circle cx="-46" cy="0" r="1.9" /><circle cx="-42.5" cy="-17.6" r="1.9" /><circle cx="-32.5" cy="-32.5" r="1.9" /><circle cx="-17.6" cy="-42.5" r="1.9" />
+        </g>
+      </symbol>
+
+      <!-- Clay diya (the flame is drawn separately so it can flicker) -->
+      <symbol id="diya" viewBox="0 0 64 40">
+        <g stroke="#2C3A57" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" filter="url(#inkwobble)">
+          <path d="M4 16 C6 34 44 38 52 20 L62 13 C54 14 48 16 40 16 Z" fill="#C9774A" />
+          <path d="M4 16 C14 21 34 21 40 16" fill="#9B5536" />
+          <path d="M12 26 C20 30 32 30 40 26" fill="none" stroke="#F2D98C" stroke-width="1.6" stroke-dasharray="0.5 4.5" />
+        </g>
+      </symbol>
+
+      <symbol id="heart" viewBox="0 0 32 32">
+        <path d="M16 27s-10-6.2-10-13a5.5 5.5 0 0 1 10-3.2A5.5 5.5 0 0 1 26 14c0 6.8-10 13-10 13z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===================== 1. ARRIVAL ===================== -->
+  <section class="arrival" id="arrival" aria-labelledby="arrival-line">
+    <div class="toran" aria-hidden="true"></div>
+    <div class="arrival__stage">
+      <div class="arrival__bird" aria-hidden="true">
+        <svg class="bird"><use href="#bird" /></svg>
+      </div>
+
+      <div class="envelope" id="envelope" aria-hidden="true">
+        <div class="envelope__back"></div>
+        <div class="envelope__paper">
+          <span class="envelope__paper-name" data-content="name"></span>
+          <span class="envelope__paper-line" data-content="arrival.envelopeFor"></span>
+        </div>
+        <svg class="envelope__pocket" viewBox="0 0 300 190" preserveAspectRatio="none">
+          <path d="M2 2 L150 112 L298 2 L298 188 L2 188 Z" fill="#F8F2E4" />
+          <path d="M2 188 L128 96 M298 188 L172 96" fill="none" stroke="#2C3A57" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+          <path d="M2 2 L2 188 L298 188 L298 2" fill="none" stroke="#2C3A57" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
+        </svg>
+        <svg class="envelope__flap" viewBox="0 0 300 120" preserveAspectRatio="none">
+          <path d="M2 2 L150 112 L298 2 Z" fill="#F3EAD6" stroke="#2C3A57" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
+        </svg>
+        <div class="envelope__seal">
+          <svg viewBox="0 0 32 32"><use href="#heart" /></svg>
+        </div>
+        <p class="envelope__stamp" data-content="arrival.stamp"></p>
+      </div>
+
+      <p class="arrival__line" id="arrival-line" data-content="arrival.line"></p>
+      <div class="arrival__actions">
+        <button class="btn btn--ink" id="open-btn" type="button" data-content="arrival.open"></button>
+        <button class="btn btn--ghost" id="notyet-btn" type="button" data-content="arrival.notYet"></button>
+      </div>
+      <p class="arrival__reply" id="notyet-reply" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <main id="journey" class="journey" aria-hidden="true">
+
+    <!-- ===================== 2. REVEAL ===================== -->
+    <section class="reveal" id="reveal" aria-labelledby="reveal-title">
+      <div class="toran" aria-hidden="true"></div>
+      <svg class="reveal__flower reveal__flower--l draw" aria-hidden="true"><use href="#sprig" /></svg>
+      <svg class="reveal__flower reveal__flower--r draw" aria-hidden="true"><use href="#sprig" /></svg>
+
+      <p class="reveal__question hand" data-content="reveal.question"></p>
+
+      <div class="calendar" id="calendar" aria-hidden="true">
+        <div class="calendar__rings"><i></i><i></i></div>
+        <div class="calendar__month" id="cal-month"></div>
+        <div class="calendar__pages" id="cal-pages"></div>
+      </div>
+
+      <h1 class="reveal__title" id="reveal-title">
+        <span class="reveal__title-a" data-split></span>
+        <span class="reveal__title-b" data-split></span>
+      </h1>
+      <p class="reveal__sub" id="reveal-sub"></p>
+
+      <a class="reveal__scroll" href="#letter">
+        <span class="hand" data-content="reveal.scrollHint"></span>
+        <svg viewBox="0 0 24 40" aria-hidden="true"><path d="M12 2 V36 M4 28 L12 37 L20 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </a>
+    </section>
+
+    <!-- ===================== 3. LETTER ===================== -->
+    <section class="letter" id="letter" aria-label="चिट्ठी">
+      <article class="paper">
+        <div class="paper__sheet" aria-hidden="true"></div>
+        <svg class="paper__flower" aria-hidden="true"><use href="#sprig" /></svg>
+        <svg class="paper__mehendi paper__mehendi--tr" aria-hidden="true"><use href="#mehendi" /></svg>
+        <svg class="paper__mehendi paper__mehendi--bl" aria-hidden="true"><use href="#mehendi" /></svg>
+        <div class="paper__body">
+          <h2 class="paper__greeting" data-content="letter.greeting"></h2>
+          <div class="paper__text" id="letter-text"></div>
+          <p class="paper__signoff" data-content="letter.signoff"></p>
+          <p class="paper__signature hand" data-content="from"></p>
+          <svg class="paper__heart" viewBox="0 0 32 32" aria-hidden="true"><use href="#heart" /></svg>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== 4. THINGS I LOVE ===================== -->
+    <section class="things" id="things" aria-labelledby="things-title">
+      <header class="things__head">
+        <p class="hand things__kicker" data-content="thingsKicker"></p>
+        <h2 class="things__title" id="things-title" data-content="thingsTitle"></h2>
+      </header>
+      <ol class="things__list" id="things-list"></ol>
+    </section>
+
+    <!-- ===================== 5. THE WISH ===================== -->
+    <section class="wish" id="wish" aria-labelledby="wish-prompt">
+      <div class="wish__inner">
+        <div class="cake" id="cake">
+          <svg class="cake__art" viewBox="0 0 260 250" aria-hidden="true">
+            <g fill="none" stroke="#2C3A57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#inkwobble)">
+              <ellipse cx="130" cy="226" rx="112" ry="16" fill="#F8F2E4" />
+              <path d="M40 150 L40 214 C40 226 220 226 220 214 L220 150" fill="#C9DDEF" />
+              <ellipse cx="130" cy="150" rx="90" ry="17" fill="#F8F2E4" />
+              <path d="M40 150 C42 166 52 170 54 158 C56 174 70 176 72 162 C76 178 92 180 96 165 C100 180 118 182 122 167 C126 182 144 182 148 167 C152 180 168 180 172 164 C176 178 192 176 194 160 C198 172 210 170 214 158 C216 166 220 162 220 150" fill="#F8F2E4" />
+              <path d="M62 112 L62 146 M198 112 L198 146" />
+              <path d="M62 112 L62 148 C62 158 198 158 198 148 L198 112" fill="#F3D9D2" />
+              <ellipse cx="130" cy="112" rx="68" ry="13" fill="#F8F2E4" />
+              <path d="M62 112 C64 124 74 126 76 117 C80 130 92 130 96 120 C100 132 116 132 120 121 C124 132 140 132 144 121 C148 132 162 130 166 119 C170 130 182 128 186 117 C188 124 196 122 198 112" fill="#F8F2E4" />
+              <g stroke-width="2.6">
+                <path d="M84 138 l4 -3 M110 142 l5 1 M146 141 l4 -3 M172 136 l4 2 M70 194 l5 -2 M100 200 l4 2 M150 198 l5 -1 M186 196 l3 -3 M124 190 l4 2" stroke="#C8453B" />
+                <path d="M96 136 l4 2 M128 144 l3 -3 M160 141 l5 1 M86 204 l4 -3 M118 206 l5 1 M168 204 l4 2 M200 186 l3 3 M58 186 l4 2" stroke="#2C3A57" />
+              </g>
+              <!-- candle -->
+              <rect x="123" y="58" width="14" height="50" rx="3" fill="#F2D98C" />
+              <path d="M123 68 L137 62 M123 82 L137 76 M123 96 L137 90" stroke-width="1.6" />
+              <path d="M130 58 L130 50" stroke-width="2" />
+            </g>
+            <g class="cake__topper" font-family="Tiro Devanagari Hindi, serif" font-style="italic" fill="#2C3A57">
+              <text id="cake-age" x="100" y="96" font-size="26" text-anchor="middle"></text>
+              <svg x="150" y="76" width="22" height="22" viewBox="0 0 32 32" fill="#C8453B"><use href="#heart" /></svg>
+            </g>
+            <g class="cake__smoke" fill="none" stroke="#2C3A57" stroke-width="1.8" stroke-linecap="round" opacity="0">
+              <path d="M130 46 C122 38 138 30 130 22 C122 14 138 6 130 -2" />
+            </g>
+          </svg>
+<div class="diya diya--l" aria-hidden="true">
+            <svg class="diya__flame" viewBox="0 0 20 30"><path d="M10 1 C15 9 18 14 18 19 C18 25 14 29 10 29 C6 29 2 25 2 19 C2 14 5 9 10 1 Z" fill="#C8453B" stroke="#2C3A57" stroke-width="1.2" /><path d="M10 12 C13 16 14 19 14 21 C14 24 12 26 10 26 C8 26 6 24 6 21 C6 19 7 16 10 12 Z" fill="#F2D98C" /></svg>
+            <svg class="diya__bowl" viewBox="0 0 64 40"><use href="#diya" /></svg>
+          </div>
+          <div class="diya diya--r" aria-hidden="true">
+            <svg class="diya__flame" viewBox="0 0 20 30"><path d="M10 1 C15 9 18 14 18 19 C18 25 14 29 10 29 C6 29 2 25 2 19 C2 14 5 9 10 1 Z" fill="#C8453B" stroke="#2C3A57" stroke-width="1.2" /><path d="M10 12 C13 16 14 19 14 21 C14 24 12 26 10 26 C8 26 6 24 6 21 C6 19 7 16 10 12 Z" fill="#F2D98C" /></svg>
+            <svg class="diya__bowl" viewBox="0 0 64 40"><use href="#diya" /></svg>
+          </div>
+          <button class="cake__flame" id="flame" type="button" disabled>
+            <span class="cake__glow" aria-hidden="true"></span>
+            <svg viewBox="0 0 30 46" aria-hidden="true"><path d="M15 2 C22 14 28 22 28 31 C28 39 22 44 15 44 C8 44 2 39 2 31 C2 22 8 14 15 2 Z" fill="#C8453B" /><path d="M15 18 C19 25 21 29 21 33 C21 37 18 40 15 40 C12 40 9 37 9 33 C9 29 11 25 15 18 Z" fill="#F2D98C" /></svg>
+          </button>
+        </div>
+
+        <div class="wish__copy">
+          <p class="wish__prompt" id="wish-prompt" data-content="cake.prompt"></p>
+          <button class="btn btn--ink" id="wished-btn" type="button" data-content="cake.wished"></button>
+          <div class="wish__blow" id="wish-blow" hidden>
+            <p class="hand wish__hint" data-content="cake.blowHint"></p>
+            <button class="btn btn--ghost btn--small" id="mic-btn" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+              <span data-content="cake.micLabel"></span>
+            </button>
+          </div>
+          <p class="wish__done" id="wish-done" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. ENDING ===================== -->
+    <section class="ending" id="ending" aria-labelledby="ending-wish">
+      <div class="toran" aria-hidden="true"></div>
+      <div class="ending__bird" aria-hidden="true"><svg class="bird"><use href="#bird" /></svg></div>
+      <div class="note">
+        <svg class="note__rangoli" viewBox="0 0 100 100" aria-hidden="true"><use href="#rangoli" /></svg>
+        <p class="note__wish" id="ending-wish" data-content="ending.wish"></p>
+        <p class="note__closing" data-content="ending.closing"></p>
+        <p class="note__from hand" data-content="from"></p>
+      </div>
+      <button class="btn btn--ghost" id="again-btn" type="button">
+        <span data-content="ending.again"></span> <span aria-hidden="true">↺</span>
+      </button>
+    </section>
+  </main>
+
+  <!-- Music control: always reachable -->
+  <button class="music" id="music-btn" type="button" aria-pressed="false" aria-label="संगीत चलाएँ">
+    <svg class="music__disc" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="22" fill="#2C3A57" />
+      <circle cx="24" cy="24" r="17" fill="none" stroke="#45577a" stroke-width="1" />
+      <circle cx="24" cy="24" r="13" fill="none" stroke="#45577a" stroke-width="1" />
+      <circle cx="24" cy="24" r="8.5" fill="#C9DDEF" />
+      <path d="M24 28.2s-4-2.5-4-5.2a2.2 2.2 0 0 1 4-1.3 2.2 2.2 0 0 1 4 1.3c0 2.7-4 5.2-4 5.2z" fill="#C8453B" />
+    </svg>
+    <span class="music__state" aria-hidden="true">
+      <svg class="i-play" viewBox="0 0 12 12"><path d="M3 1.5 L10 6 L3 10.5 Z" fill="currentColor" /></svg>
+      <svg class="i-pause" viewBox="0 0 12 12"><path d="M3 1.5 V10.5 M9 1.5 V10.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+    </span>
+  </button>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <noscript><p class="noscript">यह सरप्राइज़ खोलने के लिए JavaScript चालू करनी होगी। ♥</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
