@@ -1,1 +1,7 @@
 .vercel
+
+# Personal photos & music: keep them local, out of the public repo
+assets/photos/*
+!assets/photos/.gitkeep
+assets/audio/*
+!assets/audio/.gitkeep

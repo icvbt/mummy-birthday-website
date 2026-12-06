@@ -37,10 +37,10 @@ Already filled with something sensible. Change anything that doesn't sound like 
 | ☐ | `letter.paragraphs` 1, 4, 6 | The opening, the "I don't say it often" paragraph, and the closing. Rewrite in your own voice if you want. |
 | ☐ | `letter.signoff` | ढेर सारे प्यार के साथ, |
 | ☐ | `things` titles | आपकी हँसी, आपके हाथ का खाना, … Swap any for something truer to her. |
-| ☐ | `reveal.subline` | ४४ बरस आपके — और आपकी वजह से यह दुनिया थोड़ी और कोमल है। |
+| ☐ | `reveal.subline` | {age} बरस आपके — और आपकी वजह से यह दुनिया थोड़ी और कोमल है। |
 | ☐ | `ending.wish` | The final wish (mentions चाय and slow mornings). Make it specific to her. |
 | ☐ | `cake.done` | भगवान करे, आपकी हर इच्छा पूरी हो। |
-| ☐ | `ui.devanagariDigits` | `true` shows ६ / ४४. Set to `false` for 6 / 44. |
+| ☐ | `ui.devanagariDigits` | `true` shows ६ / ५० instead of 6 / 50. |
 
 ---
 
